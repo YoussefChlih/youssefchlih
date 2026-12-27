@@ -1,56 +1,82 @@
 <div align="center">
-  <h1>
-    <picture>
-      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/signature-mobile-dark.svg" />
-      <source media="(max-width: 600px)" srcset="assets/signature-mobile-light.svg" />
-      <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg" />
-      <img src="assets/signature-light.svg" width="100%" alt="Youssef CHLIH" />
-    </picture>
-  </h1>
-  <h3>Big Data &amp; Artificial Intelligence Engineer</h3>
-  <p>I build data pipelines, train machine learning models, and turn them into applications people can use.</p>
-  <p>
-    <a href="https://www.linkedin.com/in/youssef-chlih/">LinkedIn</a> ·
-    <a href="mailto:youssefchlih.ai@gmail.com">Email</a> ·
-    <a href="https://github.com/YoussefChlih?tab=repositories">Repositories</a>
-  </p>
+
+# Youssef CHLIH
+
+### Big Data & Artificial Intelligence Engineer
+
+Building data pipelines, machine learning systems, AI applications, and deployable products.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-youssef--chlih-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/youssef-chlih)
+[![Email](https://img.shields.io/badge/Email-youssefchlih.ai%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:youssefchlih.ai@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-YoussefChlih-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YoussefChlih)
+
 </div>
+
+---
 
 ## Focus
 
-- **Data engineering** · Extracting, transforming, validating, and exporting data
-- **Applied machine learning** · Computer vision, NLP, and speech classification
-- **AI engineering** · Deep learning, retrieval-augmented generation (RAG), model serving, and MLOps
-
-## Selected projects
-
-### [3D Point Cloud Classification](https://github.com/YoussefChlih/3d-obj-rec)
-
-A Dynamic Graph CNN classifies uploaded `.off` and `.ply` point clouds across 10 ModelNet10 categories. The Streamlit interface lets you rotate the point cloud and inspect the model’s confidence by class.
-
-<a href="https://github.com/YoussefChlih/3d-obj-rec">
-  <img src="https://raw.githubusercontent.com/YoussefChlih/3d-obj-rec/f65b36e0626cac56c174b0d57b03a6b917769654/InterfacePreview.png" width="100%" alt="Streamlit interface for visualizing and classifying 3D point clouds" />
-</a>
-
-`PyTorch` · `Streamlit` · `Plotly`
-
-| Project | What it does |
-| --- | --- |
-| **[CV Ranking](https://github.com/YoussefChlih/Cv-Ranking)** | Extracts text from PDF and TXT résumés and ranks them against a job description using entity extraction, TF-IDF similarity, and keyword weights. <br> `Flask` · `spaCy` · `scikit-learn` |
-| **[Web Scraping Agent](https://github.com/YoussefChlih/web_scraping_agent)** | Collects data from JavaScript-rendered pages, displays extraction progress, and exports results as CSV, JSON, or Excel. <br> `React` · `FastAPI` · `Selenium` · `pandas` |
-| **[Speech Emotion Detection](https://github.com/YoussefChlih/Speech_emotion_detection)** | Uses TensorFlow.js to classify speech into seven emotion categories in the browser and shows how predictions change over a recording. <br> `JavaScript` · `TensorFlow.js` |
+`Big Data` - `Machine Learning` - `Deep Learning` - `NLP` - `Computer Vision` - `RAG` - `MLOps`
 
 ## Skills
 
-| Area | Tools |
-| --- | --- |
-| **Machine learning** | Python · PyTorch · TensorFlow · scikit-learn |
-| **Web & APIs** | FastAPI · Flask · React · JavaScript · HTML · CSS |
-| **Data storage** | PostgreSQL · MongoDB · MySQL · Redis |
-| **Engineering tools** | Docker · Kubernetes · Git · GitHub Actions · Linux |
+<div align="center">
 
-## GitHub
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,fastapi,react,js,html,css" />
+<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,docker,kubernetes,git,githubactions,linux" />
 
-[Public repositories](https://github.com/YoussefChlih?tab=repositories) · [Stars](https://github.com/YoussefChlih?tab=stars) · [Contribution history](https://github.com/YoussefChlih)
+</div>
 
-**Open to opportunities in Big Data, AI engineering, and machine learning.**
+## Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| [Cv-Ranking](https://github.com/YoussefChlih/Cv-Ranking) | AI recruitment and CV ranking system. | `Python` `FastAPI` `NLP` |
+| [3d-obj-rec](https://github.com/YoussefChlih/3d-obj-rec) | 3D point cloud object recognition. | `TensorFlow` `DGCNN` `Streamlit` |
+| [web_scraping_agent](https://github.com/YoussefChlih/web_scraping_agent) | Full-stack web scraping and data export tool. | `React` `FastAPI` `Selenium` |
+| [Speech_emotion_detection](https://github.com/YoussefChlih/Speech_emotion_detection) | Speech emotion classification model. | `Python` `TensorFlow` `Librosa` |
+
+<p align="center">
+  <img src="https://img.shields.io/github/last-commit/YoussefChlih/Cv-Ranking?style=flat-square&label=Cv-Ranking" />
+  <img src="https://img.shields.io/github/last-commit/YoussefChlih/3d-obj-rec?style=flat-square&label=3d-obj-rec" />
+  <img src="https://img.shields.io/github/last-commit/YoussefChlih/web_scraping_agent?style=flat-square&label=web_scraping_agent" />
+  <img src="https://img.shields.io/github/last-commit/YoussefChlih/Speech_emotion_detection?style=flat-square&label=Speech_emotion_detection" />
+</p>
+
+## GitHub Account
+
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=YoussefChlih&style=flat-square&color=blue)
+![Followers](https://img.shields.io/github/followers/YoussefChlih?style=flat-square&logo=github)
+![Stars](https://img.shields.io/github/stars/YoussefChlih?style=flat-square&logo=github)
+![Public Repos](https://img.shields.io/badge/dynamic/json?style=flat-square&label=Public%20Repos&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FYoussefChlih&logo=github)
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YoussefChlih&theme=github_dark" />
+<br/><br/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YoussefChlih&theme=github_dark" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YoussefChlih&theme=github_dark" />
+
+</div>
+
+## Push & Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YoussefChlih&theme=github-dark-blue&hide_border=true" />
+<br/><br/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YoussefChlih&theme=github-compact&hide_border=true&area=true" />
+<br/><br/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YoussefChlih&theme=github_dark" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YoussefChlih&theme=github_dark&utcOffset=1" />
+
+</div>
+
+---
+
+<div align="center">
+
+Open to opportunities in Big Data, AI Engineering, Machine Learning, Computer Vision, NLP, RAG, and MLOps.
+
+</div>
